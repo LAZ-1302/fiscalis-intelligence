@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "category": "direct",
+    "question": "Quelles sont les obligations comptables des commerçants selon la loi 9-88 ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 2,
+    "category": "direct",
+    "question": "Que prévoit la loi 9-88 concernant la comptabilité des commerçants ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 3,
+    "category": "direct",
+    "question": "Quels sont les domaines de formation ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 4,
+    "category": "direct",
+    "question": "Quelles dispositions sont prévues par la loi 17-95 ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 5,
+    "category": "direct",
+    "question": "Quel est l'objet de la loi 5-96 ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 6,
+    "category": "direct",
+    "question": "Quels sujets sont traités dans le Code de commerce ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 7,
+    "category": "direct",
+    "question": "Quelles informations contient le CGNC ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 8,
+    "category": "direct",
+    "question": "Quelles mesures concernant la formation sont mentionnées dans la loi de finances 2026 ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 9,
+    "category": "direct",
+    "question": "Quels documents juridiques sont disponibles dans la base documentaire ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 10,
+    "category": "direct",
+    "question": "Quelles sont les principales dispositions de la loi 5-96 concernant les SARL ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 11,
+    "category": "paraphrase",
+    "question": "Comment les commerçants doivent-ils organiser leur comptabilité ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 12,
+    "category": "paraphrase",
+    "question": "Quelles règles encadrent la tenue des comptes des commerçants ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 13,
+    "category": "paraphrase",
+    "question": "Quels types de formation sont cités dans la loi de finances 2026 ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 14,
+    "category": "paraphrase",
+    "question": "De quoi parle la réglementation relative aux sociétés anonymes ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 15,
+    "category": "paraphrase",
+    "question": "Quel texte juridique réglemente certaines formes de sociétés commerciales ?",
+    "expected_status": "answer"
+  },
+  {
+    "id": 16,
+    "category": "partial",
+    "question": "Donnez les principales obligations comptables et expliquez leur importance.",
+    "expected_status": "partial"
+  },
+  {
+    "id": 17,
+    "category": "partial",
+    "question": "Présentez les règles relatives aux sociétés commerciales et donnez des exemples.",
+    "expected_status": "partial"
+  },
+  {
+    "id": 18,
+    "category": "partial",
+    "question": "Expliquez les domaines de formation et leurs objectifs pédagogiques.",
+    "expected_status": "partial"
+  },
+  {
+    "id": 19,
+    "category": "partial",
+    "question": "Quelles sont les obligations des entreprises et quelles sanctions risquent-elles ?",
+    "expected_status": "partial"
+  },
+  {
+    "id": 20,
+    "category": "partial",
+    "question": "Comparez les dispositions applicables aux SARL et aux sociétés anonymes.",
+    "expected_status": "partial"
+  },
+  {
+    "id": 21,
+    "category": "no_answer",
+    "question": "Quel est le prix d'un billet d'avion pour Paris ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 22,
+    "category": "no_answer",
+    "question": "Quelle est la météo prévue demain à Agadir ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 23,
+    "category": "no_answer",
+    "question": "Quel est le taux de change actuel entre l'euro et le dollar ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 24,
+    "category": "no_answer",
+    "question": "Combien coûte un ordinateur portable au Maroc ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 25,
+    "category": "no_answer",
+    "question": "Quelle est la date du prochain examen à l'ENCG ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 26,
+    "category": "unrelated",
+    "question": "Comment préparer une pizza ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 27,
+    "category": "unrelated",
+    "question": "Pourquoi le ciel est-il bleu ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 28,
+    "category": "unrelated",
+    "question": "Comment apprendre à jouer de la guitare ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 29,
+    "category": "unrelated",
+    "question": "Quels sont les meilleurs exercices pour courir plus vite ?",
+    "expected_status": "abstain"
+  },
+  {
+    "id": 30,
+    "category": "unrelated",
+    "question": "Racontez-moi une histoire amusante.",
+    "expected_status": "abstain"
+  }
+]

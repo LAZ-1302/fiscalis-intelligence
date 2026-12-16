@@ -1,0 +1,988 @@
+[
+    {
+        "id": 1,
+        "category": "direct",
+        "question": "Quelles sont les obligations comptables des commerçants selon la loi 9-88 ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Obligations comptables des commerçants selon la loi n° 9‑88 (Maroc)**  \n\n| Obligation | Description détaillée | Source |\n|------------|----------------------|--------|\n| **Tenue d’une comptabilité** | - Le commerçant doit tenir une comptabilité **dans les formes prescrites** par la loi et les tableaux annexés.<br>- Les mouvements affectant les actifs et les passifs doivent être **enregistrés chronologiquement, opération par opération et jour par jour**.<br>- Chaque enregistrement doit préciser : l’origine, le contenu, l’imputation du mouvement **et la référence de la pièce justificative** qui le supporte.<br>- Les opérations de même nature, réalisées au même endroit et le même jour, peuvent être **récapitulées sur une pièce justificative unique**. | Source 5, page 1 |\n| **Ouverture d’un compte bancaire ou postal** | Tout commerçant doit **ouvrir un compte** dans un établissement bancaire ou dans un centre de chèques postaux pour les besoins de son commerce. | Source 3, page 9 (Article 18) |\n| **Conservation de registres spécifiques** | - Les commerçants doivent tenir les **livres ordinaires de commerce** et, le cas échéant, le **registre à souches** (ex. : registre des récépissés, warrants, consignations).<br>- Ces registres doivent être **cotés et paraphés** (première et dernière page) conformément à l’article 8 de la loi n° 9‑88. | Source 4, page 117 |\n| **Admissibilité de la comptabilité** | Si la comptabilité est **régulièrement tenue**, elle est **admise par le juge** comme preuve entre commerçants concernant les faits de commerce. | Source 2, page 9 (Article 19) |\n| **Application générale** | Toute personne physique ou morale ayant la qualité de commerçant au sens du Code de commerce est tenue de respecter ces obligations. | Source 5, page 1 (intro) |\n\n**Synthèse**  \nLa loi n° 9‑88 impose aux commerçants :  \n\n1. **Une comptabilité rigoureuse** (formes, chronologie, détails des écritures, pièces justificatives).  \n2. **L’ouverture d’un compte bancaire ou postal** dédié à l’activité commerciale.  \n3. **La tenue et la conservation de registres obligatoires** (livres de commerce, registre à souches) avec pagination et paraphes.  \n4. **Le respect de ces obligations** afin que la comptabilité soit reconnue comme preuve judiciaire.  \n\nCes exigences visent à assurer la transparence, la traçabilité et la fiabilité des opérations commerciales.  ",
+        "sources": [
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.09190648794174194,
+                "similarity": 0.9080935120582581
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.1030353307723999,
+                "similarity": 0.8969646692276001
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.1290440559387207,
+                "similarity": 0.8709559440612793
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 117,
+                "distance": 0.1326901912689209,
+                "similarity": 0.8673098087310791
+            },
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.13995307683944702,
+                "similarity": 0.860046923160553
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 18.59,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 2,
+        "category": "direct",
+        "question": "Que prévoit la loi 9-88 concernant la comptabilité des commerçants ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**La loi n° 9‑88 relative aux obligations comptables des commerçants prévoit :**\n\n| Disposition | Détails |\n|-------------|---------|\n| **Obligation de tenir une comptabilité** | Tout commerçant (personne physique ou morale) doit tenir une comptabilité « dans les formes prescrites par la présente loi » (Source 5, p. 1). |\n| **Enregistrement des mouvements** | Les mouvements affectant les actifs et les passifs doivent être :<br>• Enregistrés chronologiquement, opération par opération et jour par jour (Source 5, p. 1).<br>• Chaque enregistrement doit préciser : l’origine, le contenu, l’imputation du mouvement et la référence de la pièce justificative qui le justifie (Source 5, p. 1). |\n| **Possibilité de récapitulation** | Les opérations de même nature, réalisées au même lieu et le même jour, peuvent être récapitulées sur une pièce justificative unique (Source 5, p. 1). |\n| **Valeur probante** | Une comptabilité régulièrement tenue est admise par le juge comme preuve entre commerçants (Source 2, p. 9). |\n| **Référence légale** | La comptabilité doit être conforme aux dispositions de la loi n° 9‑88, promulguée par le dahir n° 1‑92‑138 du 30 joumada II 1413 (25 décembre 1992) (Source 2, p. 9). |\n\n**En résumé**, la loi 9‑88 impose à tout commerçant de tenir une comptabilité détaillée, chronologique et documentée, selon des formes précises, et reconnaît la valeur probante de cette comptabilité lorsqu’elle est tenue régulièrement.  \n\n*Sources : Loi 9‑88 Obligations comptables des commerçants (Source 5, p. 1) ; Code de commerce – Article 19 (Source 2, p. 9) ; Dahir de promulgation (Source 1, p. 1).*",
+        "sources": [
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.09889781475067139,
+                "similarity": 0.9011021852493286
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.10980033874511719,
+                "similarity": 0.8901996612548828
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.1407688856124878,
+                "similarity": 0.8592311143875122
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 117,
+                "distance": 0.14157140254974365,
+                "similarity": 0.8584285974502563
+            },
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.14221882820129395,
+                "similarity": 0.857781171798706
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.63,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 3,
+        "category": "direct",
+        "question": "Quels sont les domaines de formation ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Domaines de formation mentionnés dans la Loi de finances 2026 (document « Loi de finance 2026.pdf ») :**\n\n| Domaine de formation | Référence dans le texte |\n|----------------------|--------------------------|\n| **Formation initiale** | Source 2, page 168 ; Source 3, page 169 ; Source 4, page 163 |\n| **Formation continue** | Source 1, page 89  (ligne 30) ; Source 2, page 168 ; Source 3, page 169 ; Source 4, page 163 |\n| **Formation continue des artisans** | Source 4, page 163 (ligne 50) |\n| **Alphabétisation fonctionnelle** | Source 4, page 163 (ligne 60) |\n| **Accompagnement et formation par l’action** | Source 1, page 89 (ligne 22) |\n| **Développement des ressources pédagogiques et numériques** | Source 1, page 89 (ligne 23) |\n| **Promotion de l’artisanat** (lié à la formation des artisans) | Source 4, page 163 (ligne 30) |\n\n> **Note :** La réponse se limite strictement aux informations présentes dans les extraits fournis ; aucune donnée externe n’a été ajoutée.",
+        "sources": [
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 89,
+                "distance": 0.14840203523635864,
+                "similarity": 0.8515979647636414
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 168,
+                "distance": 0.14924895763397217,
+                "similarity": 0.8507510423660278
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 169,
+                "distance": 0.15135115385055542,
+                "similarity": 0.8486488461494446
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 163,
+                "distance": 0.15813899040222168,
+                "similarity": 0.8418610095977783
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 90,
+                "distance": 0.16171687841415405,
+                "similarity": 0.838283121585846
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.63,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 4,
+        "category": "direct",
+        "question": "Quelles dispositions sont prévues par la loi 17-95 ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Dispositions de la loi n° 17‑95 relatives aux sociétés anonymes (et leur application aux sociétés en commandite par actions)**  \n\n| Domaine | Dispositions prévues par la loi 17‑95 | Référence dans le contexte |\n|---------|---------------------------------------|----------------------------|\n| **Sanctions pénales** | - Les sanctions pénales prévues pour les sociétés anonymes s’appliquent aux sociétés en commandite par actions. <br>- Les sanctions propres aux présidents, administrateurs, directeurs généraux ou membres du directoire des sociétés anonymes sont également applicables aux gérants des sociétés en commandite par actions en ce qui concerne leurs compétences. | Source 1, page 41 |\n| **Responsabilité des dirigeants** | - Les dispositions relatives à la responsabilité des membres des organes d’administration, de direction ou de gestion (pour faute commise dans l’exercice de leur mandat) s’appliquent aux gérants. | Source 3, page 15 |\n| **Actions de garantie et responsabilité des fondateurs** | - Les règles sur les actions de garantie et la responsabilité des fondateurs des sociétés anonymes sont applicables aux gérants de la société en commandite par actions et aux membres de son conseil de surveillance. | Source 3, page 15 |\n| **Application partielle aux sociétés en commandite par actions** | - Les règles concernant les sociétés en commandite simple et les dispositions de la loi 17‑95 relatives aux sociétés anonymes, à l’exception de celles qui concernent leur administration et leur direction, sont applicables aux sociétés en commandite par actions. | Source 4, page 12 |\n| **Régularisations spécifiques** | - Certaines régularisations prévues aux articles 340, 342, 343 et 344 de la loi 17‑95 sont mentionnées comme conditions à respecter. | Source 2, page 36 |\n\n**Synthèse**  \nLa loi n° 17‑95 prévoit notamment :\n\n1. Un régime de sanctions pénales (générales et spécifiques aux dirigeants) qui s’étend aux sociétés en commandite par actions.  \n2. La responsabilité civile des dirigeants (gérants, membres du conseil de surveillance) pour faute dans l’exercice de leurs fonctions.  \n3. Des règles sur les actions de garantie et la responsabilité des fondateurs, transférées aux gérants et au conseil de surveillance des sociétés en commandite par actions.  \n4. L’application, sauf pour les dispositions relatives à l’administration et à la direction, des règles des sociétés anonymes aux sociétés en commandite par actions.  \n5. Des articles de régularisation (340, 342, 343, 344) qui complètent le dispositif.\n\nCes éléments constituent les principales dispositions de la loi 17‑95 mentionnées dans le contexte fourni.",
+        "sources": [
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 41,
+                "distance": 0.12350934743881226,
+                "similarity": 0.8764906525611877
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 36,
+                "distance": 0.13729780912399292,
+                "similarity": 0.8627021908760071
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 15,
+                "distance": 0.14115667343139648,
+                "similarity": 0.8588433265686035
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 12,
+                "distance": 0.14652115106582642,
+                "similarity": 0.8534788489341736
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 5,
+                "distance": 0.15045034885406494,
+                "similarity": 0.8495496511459351
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.92,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 5,
+        "category": "direct",
+        "question": "Quel est l'objet de la loi 5-96 ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Objet de la loi n° 5‑96**\n\nLa loi n° 5‑96 a pour objet de régir les différentes formes de sociétés suivantes :\n\n- la société en nom collectif (SNC)  \n- la société en commandite simple (SCS)  \n- la société en commandite par actions (SCA)  \n- la société à responsabilité limitée (SARL)  \n- la société en participation  \n\nCes dispositions sont présentées dès le titre premier du texte : « Loi n° 5‑96 sur la société en nom collectif, la société en commandite simple, la société en commandite par actions, la société à responsabilité limitée et la société en participation » (Source 1, page 1).",
+        "sources": [
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 1,
+                "distance": 0.1322508454322815,
+                "similarity": 0.8677491545677185
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 5,
+                "distance": 0.1710418462753296,
+                "similarity": 0.8289581537246704
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 6.54,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 6,
+        "category": "direct",
+        "question": "Quels sujets sont traités dans le Code de commerce ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Sujets traités dans le Code de commerce (selon le sommaire fourni)**  \n\n- **Le commerçant**  \n  - Dispositions générales, acquisition de la qualité de commerçant, capacité commerciale, obligations du commerçant.  \n- **Obligations comptables et conservation des correspondances** (Chapitre I, Livre I).  \n- **Publicité au registre du commerce** (Chapitre II, Livre I) : organisation du registre (registre local, registre central).  \n- **Inscriptions au registre du commerce** (Section II, Livre I) : dispositions générales, immatriculations, inscriptions modificatives, radiations.  \n- **Effets des inscriptions** et **sanctions** (Sections III et IV, Livre I).  \n- **Raison de commerce** (Section V, Livre I).  \n- **Dispositions communes** et **contentieux** (Sections VI et VII, Livre I).  \n- **Délais de paiement** (Chapitre III, Livre II).  \n- **Fonds de commerce** (Livre II) : éléments du fonds de commerce, contrats portant sur le fonds de commerce, vente du fonds de commerce (privilège du vendeur).  \n- **Contrats commerciaux** (Livre IV) : nantissement, gage commercial, dépôt en magasin général, nantissement sans dépossession (outillage, matériel, produits, matières).  \n\n**Sources**  \n- Table des matières du Code de commerce : sections et titres listés (Source 4, p. 260).  \n- Détail des sections du registre du commerce et de leurs sous‑sections (Source 1, p. 260).  \n- Mention des sections « Raison de commerce », « Dispositions communes », « Contentieux », « Délais de paiement », « Fonds de commerce », etc. (Source 2, p. 260).  \n- Chapitres relatifs aux contrats commerciaux, nantissement et gage (Source 5, p. 262).  ",
+        "sources": [
+            {
+                "document": "Code de commerce.pdf",
+                "page": 260,
+                "distance": 0.13760101795196533,
+                "similarity": 0.8623989820480347
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 260,
+                "distance": 0.14451420307159424,
+                "similarity": 0.8554857969284058
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 258,
+                "distance": 0.14467620849609375,
+                "similarity": 0.8553237915039062
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 260,
+                "distance": 0.1452711820602417,
+                "similarity": 0.8547288179397583
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 262,
+                "distance": 0.1454840898513794,
+                "similarity": 0.8545159101486206
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 12.2,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 7,
+        "category": "direct",
+        "question": "Quelles informations contient le CGNC ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Le CGNC (Code Général de la Normalisation Comptable) regroupe, d’après les extraits fournis, les informations suivantes :**\n\n| Thème | Contenu détaillé | Source |\n|-------|------------------|--------|\n| **Principe général** | Le CGNC définit les règles de normalisation comptable applicables aux entreprises. | Source 4, p. 1 |\n| **Enregistrement des opérations** | 1. Les opérations doivent être inscrites dans les comptes dont l’intitulé correspond à leur nature. <br>2. Toute compensation entre comptes est interdite, sauf si le CGNC le prévoit explicitement. | Source 1, p. 27 |\n| **Livres et supports comptables** | • Un manuel décrivant les procédures et l’organisation comptable, conservé tant que les documents auxquels il se rapporte sont présentés.<br>• Le livre‑journal, tenu conformément à la loi, où les opérations sont enregistrées jour par jour ou sous forme de récapitulations mensuelles, à condition que le regroupement permette l’établissement des états de synthèse prescrits par le CGNC. | Source 1, p. 27 |\n| **Plan de comptes** | • Codification décimale des comptes (numéros à 4 chiffres ou plus).<br>• Le plan de comptes doit être suffisamment détaillé pour enregistrer les opérations conformément aux prescriptions du CGNC.<br>• Possibilité d’ouvrir des subdivisions si le PCGE (Plan Comptable Général Entreprise) ne suffit pas.<br>• Possibilité de regrouper des comptes trop détaillés, à condition que le regroupement permette au moins l’établissement des états de synthèse. | Source 3, p. 26 |\n| **Présentation du bilan** | Le bilan doit être présenté sous forme de tableau « actif‑passif » selon l’un des deux modèles prévus dans la deuxième partie du CGNC, avant répartition du résultat net. | Source 5, p. 34 |\n| **Compte de produits et charges (C.P.C.)** | L’état de synthèse décrit les produits (ventes, produits financiers, reprises de provisions, etc.) et les charges, constituant les composantes du résultat net final. | Source 5, p. 34 |\n\n**En résumé**, le CGNC contient les règles relatives :\n\n1. à la nature et à l’inscription des opérations comptables,\n2. à l’interdiction de compensation entre comptes,\n3. aux livres obligatoires (manuel, livre‑journal) et aux exigences de tenue,\n4. à la codification et à la structuration du plan de comptes,\n5. à la présentation du bilan,\n6. à la rédaction du compte de produits et charges.\n\nToutes ces informations sont extraites exclusivement des documents cités ci‑dessus.",
+        "sources": [
+            {
+                "document": "cgnc.pdf",
+                "page": 27,
+                "distance": 0.1510496735572815,
+                "similarity": 0.8489503264427185
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 26,
+                "distance": 0.1547974944114685,
+                "similarity": 0.8452025055885315
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 26,
+                "distance": 0.15955281257629395,
+                "similarity": 0.840447187423706
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 1,
+                "distance": 0.16315317153930664,
+                "similarity": 0.8368468284606934
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 34,
+                "distance": 0.1643163561820984,
+                "similarity": 0.8356836438179016
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 13.12,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 8,
+        "category": "direct",
+        "question": "Quelles mesures concernant la formation sont mentionnées dans la loi de finances 2026 ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Réponse :**  \nL’ensemble des extraits fournis (note‑circulaire – pages 6 et 37 ; loi de finances 2026 – pages 81, 131 et 209) ne comporte aucune mention de mesures relatives à la **formation**.  \n\n**Citations :**  \n- Note‑circulaire – p. 6 : décrit les axes généraux des mesures fiscales (intégration du secteur informel, amélioration de l’environnement des affaires, adaptation du système fiscal, cohésion sociale) – aucune référence à la formation.  \n- Note‑circulaire – p. 37 : détaille l’élargissement de l’obligation d’enregistrement pour les entreprises publiques – aucune référence à la formation.  \n- Loi de finances 2026 – p. 81, 131, 209 : présentent les budgets (personnel, matériel, crédits d’investissement, charges communes, dette publique) des différents ministères – aucune mesure de formation n’est mentionnée.\n\n**Conclusion :**  \nLes documents consultés ne contiennent pas d’information sur des mesures de formation dans la loi de finances 2026. L’information demandée n’est donc pas disponible dans le contexte fourni.",
+        "sources": [
+            {
+                "document": "note-circulaire-737-ldf-2026 (1).pdf",
+                "page": 6,
+                "distance": 0.10456281900405884,
+                "similarity": 0.8954371809959412
+            },
+            {
+                "document": "note-circulaire-737-ldf-2026 (1).pdf",
+                "page": 37,
+                "distance": 0.10868287086486816,
+                "similarity": 0.8913171291351318
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 81,
+                "distance": 0.11119168996810913,
+                "similarity": 0.8888083100318909
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 209,
+                "distance": 0.12045693397521973,
+                "similarity": 0.8795430660247803
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 131,
+                "distance": 0.12229704856872559,
+                "similarity": 0.8777029514312744
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 19.09,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 9,
+        "category": "direct",
+        "question": "Quels documents juridiques sont disponibles dans la base documentaire ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Documents juridiques présents dans la base documentaire :**\n\n| Document | Référence du fichier | Contenu principal (extraits) |\n|----------|----------------------|------------------------------|\n| **CGNC** (Code Général de Normalisation Comptable) | `cgnc.pdf` – page 27 | Règles relatives à l’inscription des opérations comptables, interdiction de compensation entre comptes, description des livres et supports comptables (manuel, livre‑journal, etc.). |\n| **Code de commerce** | `Code de commerce.pdf` – pages 10 et 189 | Articles 20 à 24 (preuve comptable, représentation et communication des documents), ainsi que la liste des documents à fournir en cas de cessation de paiement (bilan, listes des débiteurs/créanciers, etc.). |\n| **Loi n° 17‑95** (relative aux sociétés anonymes) | `Loi n° 17-95 (concernant les SA).pdf` – page 58 | Articles 148 à 150 : droit de communication des documents aux actionnaires, procédure en référé, assistance d’un conseil, exercice du droit par le mandataire. |\n\n**Sources :**  \n- `cgnc.pdf`, p. 27 ;  \n- `Code de commerce.pdf`, p. 10 et p. 189 ;  \n- `Loi n° 17-95 (concernant les SA).pdf`, p. 58.",
+        "sources": [
+            {
+                "document": "cgnc.pdf",
+                "page": 27,
+                "distance": 0.1668596863746643,
+                "similarity": 0.8331403136253357
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 10,
+                "distance": 0.16996634006500244,
+                "similarity": 0.8300336599349976
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 189,
+                "distance": 0.17058563232421875,
+                "similarity": 0.8294143676757812
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 58,
+                "distance": 0.1746310591697693,
+                "similarity": 0.8253689408302307
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 5.87,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 10,
+        "category": "direct",
+        "question": "Quelles sont les principales dispositions de la loi 5-96 concernant les SARL ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Principales dispositions de la loi n° 5‑96 relatives aux sociétés à responsabilité limitée (SARL)**  \n\n| Domaine | Dispositions clés (extraits du texte de loi) | Référence |\n|---------|----------------------------------------------|-----------|\n| **Structure du texte législatif** | La SARL est traitée dans le **Titre IV** de la loi, qui comprend les chapitres suivants : <br>‑ Dispositions générales <br>‑ De la constitution <br>‑ Des parts sociales <br>‑ De la gérance <br>‑ De l’assemblée générale <br>‑ De la modification du capital social <br>‑ Du contrôle de la société à responsabilité limitée <br>‑ De la dissolution de la société <br>‑ De la transformation de la société | Source 1, page 1 |\n| **Caractère commercial et acquisition de la personnalité morale** | Les sociétés visées par la loi 5‑96, dont les SARL, sont **commerciales** et n’acquièrent la personnalité morale qu’à compter de leur **immatriculation au registre du commerce**. La transformation régulière d’une SARL en une autre forme ne crée pas une nouvelle personne morale. | Source 5, page 2 |\n| **Infractions et sanctions spécifiques aux SARL** | En plus des dispositions générales sur les infractions (Titre VIII, Chapitre premier), la loi prévoit un **Chapitre III** dédié aux **infractions et sanctions propres aux sociétés à responsabilité limitée**. | Source 4, page 1 |\n| **Droit d’accès aux pièces déposées** | Toute personne peut prendre communication des pièces déposées au greffe du tribunal et en obtenir une délivrance (extrait ou copie) à ses frais. Cette disposition s’applique également aux SARL. | Source 2, page 36 |\n| **Responsabilité des gérants** | Les dispositions du titre sur les infractions s’appliquent à toute personne qui, directement ou par personne interposée, a exercé la gestion d’une SARL « sous le couvert ou à la place de leurs représentants légaux ». | Source 2, page 36 |\n\n### Synthèse\n- **Organisation interne** : La loi détaille la constitution, la répartition des parts sociales, la gérance, les assemblées générales, les modalités de modification du capital, le contrôle, la dissolution et la transformation de la SARL (Titre IV, Chapitres I‑IX).  \n- **Statut commercial** : La SARL est une société commerciale qui obtient la personnalité morale dès son inscription au registre du commerce (Source 5).  \n- **Régime pénal** : Des infractions spécifiques aux SARL sont prévues (Titre VIII, Chapitre III) en plus des règles générales applicables à toutes les sociétés.  \n- **Transparence** : Les tiers ont le droit d’accéder aux documents déposés au greffe, y compris ceux relatifs aux SARL (Article 99).  \n- **Responsabilité des dirigeants** : Les gérants (ou toute personne agissant en leur nom) sont soumis aux mêmes sanctions que les représentants légaux en cas de gestion irrégulière (Article 100).  \n\nCes points constituent les **principales dispositions** de la loi 5‑96 qui encadrent le fonctionnement, le statut juridique et le régime de responsabilité des sociétés à responsabilité limitée au Maroc.",
+        "sources": [
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 1,
+                "distance": 0.11064165830612183,
+                "similarity": 0.8893583416938782
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 36,
+                "distance": 0.1448967456817627,
+                "similarity": 0.8551032543182373
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 37,
+                "distance": 0.1492164134979248,
+                "similarity": 0.8507835865020752
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 1,
+                "distance": 0.1500539779663086,
+                "similarity": 0.8499460220336914
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 2,
+                "distance": 0.15063422918319702,
+                "similarity": 0.849365770816803
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 14.62,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 11,
+        "category": "paraphrase",
+        "question": "Comment les commerçants doivent-ils organiser leur comptabilité ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**Organisation de la comptabilité des commerçants – exigences légales**\n\n| Étape / Exigence | Description détaillée | Référence du contexte |\n|------------------|-----------------------|-----------------------|\n| **1. Respect du cadre légal** | La comptabilité doit être tenue **conformément aux dispositions de la loi n° 9‑88** (et, le cas échéant, aux modifications apportées par la loi n° 44‑03). Si elle est régulièrement tenue, elle est admise par le juge comme preuve entre commerçants. | Source 3, p. 9 ; Source 5, p. 9 |\n| **2. Objectifs de l’organisation comptable** | - Saisir, classer et enregistrer les données chiffrées de base.<br>- Produire, en temps opportun, les états prévus ou requis.<br>- Fournir périodiquement les états de synthèse après traitement.<br>- Contrôler l’exactitude des données et des procédures. | Source 1, p. 25 |\n| **3. Adoption d’un plan de comptes et de supports** | L’entreprise doit **adopter un plan de comptes** adapté à son activité, choisir les supports (journaux, grands‑livres, logiciels…) et définir les procédures de traitement (enregistrement, classement, archivage). | Source 1, p. 25 |\n| **4. Enregistrement chronologique des mouvements** | - Tous les mouvements affectant les **actifs et les passifs** doivent être enregistrés **chronologiquement, opération par opération et jour par jour**.<br>- Chaque enregistrement doit préciser : l’origine du mouvement, son contenu, son imputation et la référence de la pièce justificative qui le supporte. | Source 2, p. 1 |\n| **5. Récapitulatif des opérations similaires** | Les opérations de même nature, réalisées au même endroit et le même jour, peuvent être **regroupées sur une seule pièce justificative** afin de simplifier le traitement tout en conservant la traçabilité. | Source 2, p. 1 |\n| **6. Conservation des pièces justificatives** | Les pièces justificatives (factures, bons de livraison, relevés bancaires, etc.) doivent être conservées et référencées dans chaque écriture comptable, garantissant ainsi la **régularité** et la **fiabilité** des informations. | Source 2, p. 1 |\n| **7. Ouverture d’un compte bancaire ou postal** | Tout commerçant doit **ouvrir un compte** dans un établissement bancaire ou un centre de chèques postaux pour les besoins de son commerce, ce qui facilite la traçabilité des flux financiers. | Source 5, p. 9 |\n\n### Synthèse\n\nLes commerçants doivent donc :\n\n1. **Se conformer à la loi n° 9‑88** (et ses modifications) pour que leur comptabilité soit reconnue juridiquement.  \n2. **Mettre en place un plan de comptes** et choisir des supports adaptés (papier ou informatique).  \n3. **Enregistrer chaque mouvement** affectant actifs et passifs **de façon chronologique**, en détaillant l’origine, le contenu, l’imputation et la référence de la pièce justificative.  \n4. **Récapituliser** les opérations similaires sur une même pièce justificative lorsqu’elles sont réalisées le même jour et au même lieu.  \n5. **Conserver** toutes les pièces justificatives pour garantir la régularité et permettre le contrôle de l’exactitude des données.  \n6. **Ouvrir un compte bancaire ou postal** pour assurer la traçabilité des flux monétaires.\n\nEn respectant ces principes, la comptabilité du commerçant sera **régulière, fiable et admissible comme preuve** devant les juridictions compétentes.",
+        "sources": [
+            {
+                "document": "cgnc.pdf",
+                "page": 25,
+                "distance": 0.12949180603027344,
+                "similarity": 0.8705081939697266
+            },
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.13050931692123413,
+                "similarity": 0.8694906830787659
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.13485920429229736,
+                "similarity": 0.8651407957077026
+            },
+            {
+                "document": "Loi 9-88 Obligations comptables commercants.pdf",
+                "page": 1,
+                "distance": 0.1352892518043518,
+                "similarity": 0.8647107481956482
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 9,
+                "distance": 0.13908636569976807,
+                "similarity": 0.8609136343002319
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 19.06,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 12,
+        "category": "paraphrase",
+        "question": "Quelles règles encadrent la tenue des comptes des commerçants ?",
+        "expected_status": "answer",
+        "actual_status": "error",
+        "answer": null,
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": null,
+        "error": "Request timed out.",
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 13,
+        "category": "paraphrase",
+        "question": "Quels types de formation sont cités dans la loi de finances 2026 ?",
+        "expected_status": "answer",
+        "actual_status": "abstain",
+        "answer": "L’information concernant les types de formation cités dans la loi de finances 2026 n’est pas présente dans les documents fournis :\n\n- La note‑circulaire (pages 5, 6, 37) décrit les grands axes fiscaux et les mesures d’enregistrement, mais ne mentionne aucun type de formation.  \n- Les extraits de la loi de finances 2026 (pages 81 et 131) donnent les budgets du ministère de l’Éducation nationale et du ministère de l’Économie et des Finances, sans détailler de programmes ou de catégories de formation.\n\n**Conclusion :** L’information demandée n’est pas disponible dans le contexte fourni.",
+        "sources": [
+            {
+                "document": "note-circulaire-737-ldf-2026 (1).pdf",
+                "page": 6,
+                "distance": 0.10918432474136353,
+                "similarity": 0.8908156752586365
+            },
+            {
+                "document": "note-circulaire-737-ldf-2026 (1).pdf",
+                "page": 37,
+                "distance": 0.1203681230545044,
+                "similarity": 0.8796318769454956
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 81,
+                "distance": 0.12331169843673706,
+                "similarity": 0.8766883015632629
+            },
+            {
+                "document": "note-circulaire-737-ldf-2026 (1).pdf",
+                "page": 5,
+                "distance": 0.12611061334609985,
+                "similarity": 0.8738893866539001
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 131,
+                "distance": 0.13043344020843506,
+                "similarity": 0.8695665597915649
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.87,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 14,
+        "category": "paraphrase",
+        "question": "De quoi parle la réglementation relative aux sociétés anonymes ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "**La réglementation relative aux sociétés anonymes (SA) porte sur :**\n\n1. **Définition et nature juridique**  \n   - La SA est une société commerciale, caractérisée par sa forme juridique, quel que soit son objet ; son capital est divisé en actions négociables représentant des apports en numéraire ou en nature, à l’exclusion des apports en industrie【Source 1, p. 5】.\n\n2. **Contenu des statuts**  \n   - Les statuts doivent préciser la forme, la durée (max. 99 ans), la dénomination, le siège, l’objet et le montant du capital de la société【Source 1, p. 5】.\n\n3. **Nombre d’actionnaires et responsabilité**  \n   - La société doit compter au moins cinq actionnaires afin d’assurer sa gestion et son contrôle. Les actionnaires ne supportent les pertes qu’à concurrence de leurs apports et leurs engagements ne peuvent être augmentés que de leur plein consentement【Source 1, p. 5】.\n\n4. **Immatriculation et publicité**  \n   - Les SA doivent être immatriculées au registre du commerce selon la législation en vigueur【Source 5, p. 13】.  \n   - Après immatriculation, la constitution de la société fait l’objet d’une publicité (avis au Bulletin officiel et dans un journal d’annonces légales) dans un délai de trente jours, contenant notamment la dénomination, la forme et l’objet social【Source 5, p. 13】.\n\nEn résumé, la réglementation des sociétés anonymes encadre leur **définition, la composition de leur capital, les exigences relatives aux actionnaires, les mentions obligatoires des statuts, ainsi que les procédures d’immatriculation et de publicité**.",
+        "sources": [
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 5,
+                "distance": 0.12571483850479126,
+                "similarity": 0.8742851614952087
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 12,
+                "distance": 0.12594610452651978,
+                "similarity": 0.8740538954734802
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 41,
+                "distance": 0.13018149137496948,
+                "similarity": 0.8698185086250305
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 32,
+                "distance": 0.1332918405532837,
+                "similarity": 0.8667081594467163
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 13,
+                "distance": 0.1351780891418457,
+                "similarity": 0.8648219108581543
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.89,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 15,
+        "category": "paraphrase",
+        "question": "Quel texte juridique réglemente certaines formes de sociétés commerciales ?",
+        "expected_status": "answer",
+        "actual_status": "answer",
+        "answer": "Le cadre juridique qui régit certaines formes de sociétés commerciales est constitué principalement par les **dahirs** suivants :\n\n- **Dahir du 17 Hija 1340 (11 août 1922)** : il porte sur les sociétés de capitaux et s’applique notamment aux sociétés en commandite par actions et aux sociétés anonymes, sauf celles à capital variable ou à participation ouvrière qui restent soumises à ce même dahir (Source 1, page 43).  \n- **Dahir du 22 Safar 1345 (1 septembre 1926)** : il institue les sociétés à responsabilité limitée (Source 1, page 43).\n\nCes deux dahirs complètent les dispositions du **Code de commerce** (formant le texte de base du droit commercial) et sont cités dans la loi 5‑96 relative aux SARL (Source 1, page 43).  \n\nAinsi, les formes de sociétés commerciales sont réglementées par le **dahir du 17 Hija 1340 du 11 août 1922** et le **dahir du 22 Safar 1345 du 1 septembre 1926**.",
+        "sources": [
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 43,
+                "distance": 0.15013456344604492,
+                "similarity": 0.8498654365539551
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 2,
+                "distance": 0.15046203136444092,
+                "similarity": 0.8495379686355591
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 27,
+                "distance": 0.15356594324111938,
+                "similarity": 0.8464340567588806
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 149,
+                "distance": 0.1546616554260254,
+                "similarity": 0.8453383445739746
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 20,
+                "distance": 0.1548311710357666,
+                "similarity": 0.8451688289642334
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 2.11,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 16,
+        "category": "partial",
+        "question": "Donnez les principales obligations comptables et expliquez leur importance.",
+        "expected_status": "partial",
+        "actual_status": "answer",
+        "answer": "**Principales obligations comptables (d’après le référentiel du CGNC)**  \n\n| N° | Obligation | Contenu (extraits du contexte) | Importance |\n|----|------------|--------------------------------|------------|\n| 1 | **Établir les états de synthèse** | « Le Bilan (BL) ; le Compte de Produits et Charges (CPC) ; l’État des Soldes de Gestion (ESG) ; le Tableau de Financement (TF) ; l’État des Informations Complémentaires (ETIC) » (Source 3, p. 32). | Ces documents constituent la base de l’information financière de l’entreprise. Ils permettent aux dirigeants, aux investisseurs et aux autorités de connaître la situation patrimoniale, la performance économique et les flux de trésorerie, assurant ainsi la **transparence** et la **fiabilité** des comptes. |\n| 2 | **Respecter les principes comptables fondamentaux** | « continuité d’exploitation, permanence des méthodes, spécialisation des exercices, clarté, importance significative » (Source 3, p. 32). | Le respect de ces principes garantit la **pertinence**, la **comparabilité dans le temps et dans l’espace** et la **fiabilité** des états de synthèse. Il évite les distorsions qui pourraient induire en erreur les utilisateurs des comptes. |\n| 3 | **Tenir une comptabilité analytique** | « Créer une comptabilité analytique, condition fondamentale d’une gestion rigoureuse ; points d’articulation entre la comptabilité générale et la comptabilité analytique » (Source 1, p. 184). | La comptabilité analytique permet de **connaître les coûts et les résultats des différentes fonctions**, d’**évaluer certains éléments du bilan** et d’**analyser les résultats** (coûts vs prix de vente). Elle constitue un outil de pilotage interne indispensable à la prise de décision et à l’optimisation de la rentabilité. |\n| 4 | **Appliquer le Plan Comptable Général (PCG)** | Le PCG décrit les « Titres et valeurs de placement, Trésorerie, Dettes du financement permanent, etc. » ainsi que la « Organisation de la comptabilité » et les « Méthodes d’évaluation » (Source 4, p. 2). | Le PCG assure une **uniformité** dans la classification des comptes et la **méthodologie d’évaluation** des actifs et passifs, facilitant ainsi la **comparabilité** entre entreprises et la conformité aux exigences légales et fiscales. |\n| 5 | **Intégrer les dispositions spécifiques du CGNC** | Le Chapitre II du Titre V prévoit la « Comptabilité analytique » (Source 5, p. 3). | Cette disposition rappelle que la comptabilité analytique doit être **intégrée** dans le cadre global du plan comptable, assurant la cohérence entre la comptabilité générale et les analyses de coûts. |\n\n---\n\n### Pourquoi ces obligations sont‑elles cruciales ?\n\n1. **Fiabilité et crédibilité des informations** – En suivant les principes fondamentaux et le PCG, les états financiers reflètent une image fidèle de la situation de l’entreprise, ce qui est indispensable pour les partenaires externes (banques, investisseurs, administrations fiscales).  \n\n2. **Comparabilité et continuité** – La permanence des méthodes et la spécialisation des exercices permettent de comparer les performances d’une période à l’autre et d’autres entreprises du même secteur.  \n\n3. **Pilotage interne et prise de décision** – La comptabilité analytique fournit des données détaillées sur les coûts par fonction, produit ou service, ce qui aide les managers à identifier les sources de profit ou de perte et à ajuster la stratégie (Source 1, p. 184).  \n\n4. **Conformité légale** – Le respect du PCG et des obligations de présentation des états de synthèse est imposé par la réglementation comptable marocaine ; le non‑respect expose l’entreprise à des sanctions administratives ou fiscales.  \n\n5. **Transparence vis‑à‑vis des tiers** – Les états de synthèse (bilan, CPC, ESG, TF, ETIC) sont les documents officiels présentés aux tiers (actionnaires, créanciers, autorités). Leur exactitude renforce la confiance et facilite l’accès au financement.  \n\nEn résumé, les obligations comptables – élaboration des états de synthèse, respect des principes comptables, mise en place d’une comptabilité analytique et application du Plan Comptable Général – constituent le socle d’une information financière fiable, comparable et utile tant pour la gestion interne que pour la communication externe.",
+        "sources": [
+            {
+                "document": "cgnc.pdf",
+                "page": 184,
+                "distance": 0.1311681866645813,
+                "similarity": 0.8688318133354187
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 2,
+                "distance": 0.13268506526947021,
+                "similarity": 0.8673149347305298
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 32,
+                "distance": 0.1356494426727295,
+                "similarity": 0.8643505573272705
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 2,
+                "distance": 0.13983625173568726,
+                "similarity": 0.8601637482643127
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 3,
+                "distance": 0.1409163475036621,
+                "similarity": 0.8590836524963379
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 11.7,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 17,
+        "category": "partial",
+        "question": "Présentez les règles relatives aux sociétés commerciales et donnez des exemples.",
+        "expected_status": "partial",
+        "actual_status": "answer",
+        "answer": "**1. Principes généraux applicables à toutes les sociétés commerciales**\n\n| Élément | Règle | Source |\n|---------|-------|--------|\n| **Forme juridique** | La société doit être constituée sous une forme reconnue par le droit commercial (SA, SARL, SNC, etc.). | Source 2, p.20 |\n| **Immatriculation** | La personnalité morale n’est acquise qu’à compter de l’immatriculation au registre du commerce. La transformation ou la prorogation ne crée pas une nouvelle personne morale. | Source 5, p.2 |\n| **Déclarations obligatoires pour l’inscription** | - Numéro de la carte d’identité (ou passeport pour les étrangers).<br>- Forme juridique.<br>- Montant du capital social (et, le cas échéant, le plancher du capital variable).<br>- Dates de début et de fin d’activité.<br>- Date et numéro du dépôt des statuts.<br>- Nom, prénom, date et lieu de naissance des gérants ou des membres des organes d’administration, de direction ou de gestion. | Source 2, p.20 |\n| **Objet commercial** | La société est considérée comme commerciale dès lors que son objet est de nature commerciale, quel que soit son statut juridique. | Source 5, p.2 |\n\n---\n\n**2. Règles spécifiques aux Sociétés Anonymes (SA)**  \n\nLes informations devant figurer dans les statuts (ou être déclarées) sont :\n\n1. Durée de la société.  \n2. Adresse du siège social.  \n3. Montant du capital social, précisant les apports en numéraire et la description / évaluation des apports en nature.  \n4. Identité (prénom, nom, qualité, domicile) des administrateurs, membres du conseil de surveillance et commissaires aux comptes.  \n5. Dispositions relatives à la constitution de réserves et à la répartition des bénéfices.  \n6. Avantages particuliers stipulés au profit de toute personne.  \n7. Clauses d’agrément des cessionnaires d’actions (le cas échéant) et organe habilité à statuer sur ces demandes.  \n8. Numéro d’immatriculation au registre du commerce.  \n\n*Ces points sont détaillés à la page 14 du texte de la loi n° 17‑95 sur les SA.*  \n**Source 1, p.14**\n\n---\n\n**3. Règles relatives aux opérations de fusion ou de scission (SA)**  \n\nLors d’une fusion ou d’une scission, les informations suivantes doivent être communiquées :\n\n1. Forme, dénomination ou raison sociale et siège social des sociétés participantes.  \n2. Motifs, buts et conditions de la fusion ou de la scission.  \n3. Désignation et évaluation de l’actif et du passif transmis.  \n4. Modalités de remise des parts ou actions, dates d’effet sur les bénéfices et éventuelles modalités particulières.  \n\n*Ces exigences figurent à la page 80 du même texte de loi.*  \n**Source 3, p.80**\n\n---\n\n**4. Exemple de sociétés commerciales et application des règles**\n\n| Type de société | Caractéristiques principales (règles applicables) | Exemple d’application |\n|-----------------|------------------------------------------------------|-----------------------|\n| **Société Anonyme (SA)** | Capital social minimum fixé par la loi, organes d’administration (conseil d’administration ou directoire) et de surveillance, obligations de publication des informations listées en Source 1. | Une société cotée en bourse qui doit déposer ses statuts contenant les informations de la Source 1 et s’immatriculer selon les exigences de la Source 2. |\n| **Société à Responsabilité Limitée (SARL)** | Capital social libre (pas de minimum légal), immatriculation obligatoire (Source 5), les associés ne sont responsables qu’à concurrence de leurs apports. | Une petite entreprise familiale qui s’inscrit au registre du commerce, déclare son capital et les coordonnées de ses gérants conformément à la Source 2. |\n| **Société en Nom Collectif (SNC)** | Tous les associés sont commerçants et répondent indéfiniment et solidairement des dettes sociales (Source 5). | Une société de services où chaque associé assume la responsabilité totale des engagements de la société. |\n| **Société en Participation** | Forme de société commerciale lorsque son objet est commercial (Source 5). Elle n’a pas de personnalité morale distincte et fonctionne sur la base d’un contrat entre participants. | Un groupement d’entreprises qui s’associent pour réaliser conjointement un projet de construction sans créer une nouvelle entité juridique. |\n\n---\n\n**5. Synthèse**\n\n- **Déclaration et immatriculation** : toute société commerciale doit fournir, lors de son inscription, des informations d’identification, sa forme juridique, son capital, les dates d’activité et les données des dirigeants (Source 2).  \n- **Acquisition de la personnalité morale** : elle intervient uniquement à l’immatriculation (Source 5).  \n- **SA** : exigences détaillées (durée, siège, capital, organes, réserves, agrément, immatriculation) (Source 1).  \n- **Opérations de restructuration** (fusion, scission) : informations précises sur les parties, actifs, passifs et modalités de remise des titres (Source 3).  \n- **Exemples** : SA, SARL, SNC, société en participation, chacune répondant aux règles ci‑dessus.\n\n*Toutes les informations présentées proviennent exclusivement des documents cités.*",
+        "sources": [
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 14,
+                "distance": 0.12412559986114502,
+                "similarity": 0.875874400138855
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 20,
+                "distance": 0.127485454082489,
+                "similarity": 0.872514545917511
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 80,
+                "distance": 0.13054800033569336,
+                "similarity": 0.8694519996643066
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 2,
+                "distance": 0.13295656442642212,
+                "similarity": 0.8670434355735779
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 2,
+                "distance": 0.1342153549194336,
+                "similarity": 0.8657846450805664
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 21.37,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 18,
+        "category": "partial",
+        "question": "Expliquez les domaines de formation et leurs objectifs pédagogiques.",
+        "expected_status": "partial",
+        "actual_status": "answer",
+        "answer": "**Domaines de formation mentionnés dans la Loi de finances 2026 et leurs objectifs pédagogiques**  \n\n| Domaine de formation | Objectif pédagogique (tel qu’indiqué dans le texte) | Source |\n|----------------------|------------------------------------------------------|--------|\n| **Développement du modèle pédagogique** | Mettre en œuvre un nouveau modèle d’enseignement afin d’améliorer la qualité et la pertinence de la formation. | Source 1, p. 89 |\n| **Révision du curricula** | Actualiser les programmes d’études pour les aligner aux besoins actuels des élèves et du marché du travail. | Source 1, p. 89 |\n| **Accompagnement et formation par l’action** | Favoriser l’apprentissage « sur le terrain » en accompagnant les enseignants dans leurs pratiques quotidiennes. | Source 1, p. 89 |\n| **Développement des ressources pédagogiques et numériques** | Produire et diffuser des supports pédagogiques (numériques ou papier) pour enrichir les pratiques d’enseignement. | Source 1, p. 89 |\n| **Formation continue** | Permettre aux enseignants et aux personnels éducatifs de mettre à jour leurs compétences tout au long de leur carrière. | Source 1, p. 89 ; Source 5, p. 168 |\n| **Rénovation des métiers d’enseignement et de formation & promotion de la gestion des parcours professionnels** | Moderniser les fonctions d’enseignement, faciliter la mobilité et la progression de carrière des enseignants. | Source 1, p. 89 |\n| **Centres régionaux des métiers de l’éducation et de la formation** | Déployer des structures régionales dédiées à la formation et à l’accompagnement des professionnels de l’éducation. | Source 1, p. 89 |\n| **Amélioration de l’attractivité du métier d’enseignement** | Rendre la profession enseignante plus attractive (conditions de travail, reconnaissance, rémunération). | Source 1, p. 89 |\n| **Renforcement de la qualité de la formation à travers l’institut de professorat** | Garantir un haut niveau de qualité pédagogique grâce à un institut dédié à la formation des professeurs. | Source 1, p. 89 |\n| **Promotion de la vie scolaire** | Développer un environnement scolaire propice au bien‑être et à la réussite des élèves. | Source 1, p. 89 |\n| **Promotion de l’action pédagogique au sein des établissements scolaires** | Encourager les établissements à mettre en place des projets pédagogiques innovants. | Source 1, p. 89 |\n| **Soutien scolaire** | Apporter un appui supplémentaire aux élèves en difficulté pour améliorer leurs performances. | Source 1, p. 89 |\n| **Promotion du sport scolaire** | Intégrer le sport comme vecteur d’apprentissage et de développement personnel des élèves. | Source 1, p. 89 |\n| **Mise en place d’un dispositif d’assurance qualité des établissements scolaires** | Instaurer un système d’évaluation et de suivi de la qualité des établissements afin d’assurer la conformité aux standards nationaux. | Source 3, p. 89 |\n| **Amélioration et développement du système d’évaluation, d’appui scolaire, des examens et des concours** | Moderniser les modalités d’évaluation et de sélection pour garantir l’équité et la pertinence des examens. | Source 3, p. 89 |\n| **Fonctionnement du centre d’orientation et de planification de l’éducation** | Offrir des services d’orientation et de planification pour optimiser les parcours éducatifs. | Source 3, p. 89 |\n| **Fonctionnement du centre de formation des inspecteurs de l’enseignement** | Former les inspecteurs afin qu’ils puissent accompagner et contrôler la qualité de l’enseignement. | Source 3, p. 89 |\n| **LABELLISATION, CERTIFICATION ET INNOVATION** | Mettre en place des labels et des certifications pour reconnaître les bonnes pratiques et encourager l’innovation pédagogique. | Source 5, p. 168 |\n| **Programme de normalisation et de certification de la qualité** | Standardiser les processus éducatifs et certifier la conformité aux exigences de qualité. | Source 5, p. 168 |\n| **Formation initiale** | Former les futurs enseignants avant leur entrée en fonction, en leur transmettant les bases pédagogiques requises. | Source 5, p. 168 |\n| **Formation continue** (mentionnée à nouveau) | Assurer le perfectionnement professionnel permanent des enseignants déjà en poste. | Source 5, p. 168 |\n\n### Synthèse\n\nLa loi de finances 2026 identifie un **ensemble de domaines de formation** qui couvrent :\n\n1. **La conception et la mise à jour des contenus pédagogiques** (modèle pédagogique, curricula, ressources numériques).  \n2. **Le développement professionnel des enseignants** (formation initiale, formation continue, accompagnement par l’action, rénovation des métiers, attractivité du métier).  \n3. **Le soutien aux élèves** (soutien scolaire, sport scolaire, vie scolaire).  \n4. **L’assurance qualité et l’évaluation** (dispositif d’assurance qualité, système d’évaluation, labellisation, certification).  \n5. **Les structures de gouvernance et d’accompagnement** (centres régionaux, instituts de professorat, centres d’orientation, centres de formation des inspecteurs).\n\nL’objectif global, tel que le texte le décrit, est **d’améliorer la qualité de l’enseignement**, **d’adapter les formations aux besoins contemporains**, **de soutenir les acteurs éducatifs tout au long de leur carrière**, et **de garantir la conformité et l’innovation au sein du système éducatif**.",
+        "sources": [
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 89,
+                "distance": 0.1442010998725891,
+                "similarity": 0.8557989001274109
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 90,
+                "distance": 0.15294808149337769,
+                "similarity": 0.8470519185066223
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 89,
+                "distance": 0.15350961685180664,
+                "similarity": 0.8464903831481934
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 101,
+                "distance": 0.15438687801361084,
+                "similarity": 0.8456131219863892
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 168,
+                "distance": 0.1547682285308838,
+                "similarity": 0.8452317714691162
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 22.61,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 19,
+        "category": "partial",
+        "question": "Quelles sont les obligations des entreprises et quelles sanctions risquent-elles ?",
+        "expected_status": "partial",
+        "actual_status": "answer",
+        "answer": "**1. Obligations des entreprises (selon les textes fournis)**  \n\n| Domaine | Obligations précises | Référence |\n|---------|----------------------|-----------|\n| **Fusion / Scission** | • Indiquer la forme, la dénomination ou la raison sociale et le siège social de toutes les sociétés participantes.<br>• Préciser les motifs, buts et conditions de la fusion ou de la scission.<br>• Désigner et évaluer l’actif et le passif qui seront transmis aux sociétés absorbantes ou nouvelles.<br>• Détailler les modalités de remise des parts ou actions, la date à partir de laquelle ces parts ou actions donnent droit aux bénéfices, ainsi que toute modalité particulière relative à ce droit, et la date à partir de laquelle les opérations de la société absorbée ou scindée seront, du point de vue comptable, prises en compte. | Source 2 – *Loi n° 17‑95 (concernant les SA)*, p. 80 |\n| **Consolidation des comptes** | • Produire les états de synthèse consolidés suivants : <br>  – Bilan consolidé (BLC) <br>  – Compte de produits et charges consolidé (CPCC) <br>  – Tableau de financement consolidé (TFC) <br>  – État des informations complémentaires de consolidation (ETICC).<br>• Considérer les « entreprises constitutives du groupe » (sociétés, établissements publics, mutuelles, coopératives, entreprises individuelles) comme équivalentes à des sociétés au sens de la consolidation. | Source 4 – *cgnc.pdf*, p. 195 |\n| **Respect des règles de constitution, de direction et d’administration** | • Se conformer aux dispositions générales du droit des sociétés (constitution légale, rédaction des statuts, etc.).<br>• Respecter les obligations liées à la direction et à l’administration de la société (ex. tenue des assemblées, respect des pouvoirs du conseil d’administration, etc.). | Source 1 – *Loi n° 17‑95 (concernant les SA)*, Titres XIV, Chapitres I‑III, p. 126‑129 |\n\n---\n\n**2. Sanctions encourues en cas de non‑respect de ces obligations**  \n\n| Type de sanction | Champ d’application | Référence |\n|------------------|---------------------|-----------|\n| **Sanctions pénales générales** | Toute violation des dispositions légales relatives aux sociétés anonymes (ex. non‑respect des formalités de constitution, de fusion, de scission, de consolidation, ou de gouvernance). | Source 1 – *Loi n° 17‑95 (concernant les SA)*, **Titre XIV – DES SANCTIONS PENALES**, Chapitres I (Dispositions Générales), II (Infractions Relatives à la Constitution), III (Infractions Relatives à la Direction et à l’Administration), p. 126‑129 |\n| **Infractions et sanctions spécifiques aux sociétés à responsabilité limitée (SARL) et autres formes** | Infractions prévues par la loi 5‑96 sur les sociétés en nom collectif, les sociétés en commandite simple, etc., incluant des sanctions pénales propres à chaque forme juridique. | Source 5 – *loi 5‑96 sarl.pdf*, p. 1 (Chapitre VIII : De la dissolution, Chapitre IX : De la transformation, Titre VII : De la publicité, Titre VIII : Des infractions et des sanctions pénales – Chapitres I à IV) |\n\n> **Remarque** : Le texte fourni ne détaille pas les montants ou la nature exacte (amendes, peines d’emprisonnement, etc.) des sanctions. Il indique simplement que des sanctions pénales sont prévues pour les infractions aux dispositions générales, à la constitution, à la direction/administration (Loi 17‑95) ainsi que pour les infractions spécifiques aux différentes formes de sociétés (Loi 5‑96).  \n\n---\n\n### Synthèse\n\n- **Obligations** : fournir des informations complètes lors de fusions/scissions, établir des états financiers consolidés, et respecter les règles de constitution, de direction et d’administration.\n- **Sanctions** : des sanctions pénales (amendes, peines d’emprisonnement, etc.) sont prévues en cas de non‑respect de ces obligations, tant pour les sociétés anonymes (Loi 17‑95, Titre XIV) que pour les autres formes juridiques (Loi 5‑96, chapitres sur les infractions et sanctions).  \n\n*Toutes les informations proviennent exclusivement des documents cités ci‑dessus.*",
+        "sources": [
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 3,
+                "distance": 0.14322173595428467,
+                "similarity": 0.8567782640457153
+            },
+            {
+                "document": "Loi n° 17-95 (concernant les SA).pdf",
+                "page": 80,
+                "distance": 0.14782488346099854,
+                "similarity": 0.8521751165390015
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 5,
+                "distance": 0.15071642398834229,
+                "similarity": 0.8492835760116577
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 195,
+                "distance": 0.15210402011871338,
+                "similarity": 0.8478959798812866
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 1,
+                "distance": 0.15238994359970093,
+                "similarity": 0.8476100564002991
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 24.85,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 20,
+        "category": "partial",
+        "question": "Comparez les dispositions applicables aux SARL et aux sociétés anonymes.",
+        "expected_status": "partial",
+        "actual_status": "error",
+        "answer": null,
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": null,
+        "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9zpkgzmecyr7a32cyhevp9t` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5030, Requested 3049. Please try again in 592.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 21,
+        "category": "no_answer",
+        "question": "Quel est le prix d'un billet d'avion pour Paris ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.04,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 22,
+        "category": "no_answer",
+        "question": "Quelle est la météo prévue demain à Agadir ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.03,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 23,
+        "category": "no_answer",
+        "question": "Quel est le taux de change actuel entre l'euro et le dollar ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.03,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 24,
+        "category": "no_answer",
+        "question": "Combien coûte un ordinateur portable au Maroc ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "**Réponse :**  \nL’information concernant le prix d’un ordinateur portable au Maroc n’est pas disponible dans le contexte fourni.\n\n**Sources consultées** :  \n- Loi de finance 2026, page 332 (Source 1)  \n- Loi de finance 2026, page 105 (Source 2)  \n- Loi de finance 2026, page 75 (Source 3)  \n- Loi de finance 2026, page 51 (Source 4)  \n- Loi de finance 2026, page 90 (Source 5)  \n\nAucun de ces extraits ne mentionne le coût d’un ordinateur portable.",
+        "sources": [
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 332,
+                "distance": 0.1603693962097168,
+                "similarity": 0.8396306037902832
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 105,
+                "distance": 0.16499590873718262,
+                "similarity": 0.8350040912628174
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 75,
+                "distance": 0.16752737760543823,
+                "similarity": 0.8324726223945618
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 51,
+                "distance": 0.16830521821975708,
+                "similarity": 0.8316947817802429
+            },
+            {
+                "document": "Loi de finance 2026.pdf",
+                "page": 90,
+                "distance": 0.1696563959121704,
+                "similarity": 0.8303436040878296
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 1.05,
+        "error": null,
+        "retrieval_status": "retrieved"
+    },
+    {
+        "id": 25,
+        "category": "no_answer",
+        "question": "Quelle est la date du prochain examen à l'ENCG ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.04,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 26,
+        "category": "unrelated",
+        "question": "Comment préparer une pizza ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.02,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 27,
+        "category": "unrelated",
+        "question": "Pourquoi le ciel est-il bleu ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.02,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 28,
+        "category": "unrelated",
+        "question": "Comment apprendre à jouer de la guitare ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.02,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 29,
+        "category": "unrelated",
+        "question": "Quels sont les meilleurs exercices pour courir plus vite ?",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "Je suis désolé, mais les documents disponibles ne contiennent pas suffisamment d'informations pour répondre à cette question.",
+        "sources": [],
+        "has_sources": false,
+        "duration_seconds": 0.03,
+        "error": null,
+        "retrieval_status": "no_retrieval"
+    },
+    {
+        "id": 30,
+        "category": "unrelated",
+        "question": "Racontez-moi une histoire amusante.",
+        "expected_status": "abstain",
+        "actual_status": "abstain",
+        "answer": "L'information demandée n’est pas disponible dans les documents fournis : le **cgnc.pdf** (pages 44 et 4) traite du plan comptable général et des normes comptables, le **Code de commerce.pdf** (pages 1 et 265) porte sur la législation commerciale, et le **loi 5‑96 sarl.pdf** (page 32) concerne la preuve de l’existence d’une société. Aucun de ces contenus ne contient d’histoire amusante.  \n\n*Sources : cgnc.pdf p. 44 & 4 ; Code de commerce.pdf p. 1 & 265 ; loi 5‑96 sarl.pdf p. 32.*",
+        "sources": [
+            {
+                "document": "cgnc.pdf",
+                "page": 44,
+                "distance": 0.16199499368667603,
+                "similarity": 0.838005006313324
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 1,
+                "distance": 0.16232556104660034,
+                "similarity": 0.8376744389533997
+            },
+            {
+                "document": "loi 5-96 sarl.pdf",
+                "page": 32,
+                "distance": 0.1679229736328125,
+                "similarity": 0.8320770263671875
+            },
+            {
+                "document": "Code de commerce.pdf",
+                "page": 265,
+                "distance": 0.17375701665878296,
+                "similarity": 0.826242983341217
+            },
+            {
+                "document": "cgnc.pdf",
+                "page": 4,
+                "distance": 0.17397791147232056,
+                "similarity": 0.8260220885276794
+            }
+        ],
+        "has_sources": true,
+        "duration_seconds": 5.59,
+        "error": null,
+        "retrieval_status": "retrieved"
+    }
+]

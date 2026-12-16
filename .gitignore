@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Backup database
+data/chroma_backup_*/
+
+# Temporary files
+*.log
+.DS_Store
+# Private data
+data/conversations.json
+data/app.db
+data/uploads/*
+
+# Chroma backups
+data/chroma_backup_*/
+tests/*.bak
